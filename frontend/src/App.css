@@ -1,0 +1,35 @@
+.weather-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.weather-input {
+  padding: 10px;
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.weather-button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #004aad;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weather-button:hover {
+  background-color: #00327d;
+}
+
+.weather-data {
+  margin-top: 30px;
+  background: #f3f3f3;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
